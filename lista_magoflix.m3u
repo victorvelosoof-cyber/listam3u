@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 group-title="Meus Canais",Combater
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=960
+#EXTINF:-1 group-title="Meus Canais",Disney
+https://iptv-org.github.io/channels/br/DisneyChannel#SD
+#EXTINF:-1 group-title="Meus Canais",ESPN
+https://iptv-org.github.io/channels/br/ESPN#SD
+#EXTINF:-1 group-title="Meus Canais",ESPN3
+https://iptv-org.github.io/channels/br/ESPN3#SD
+#EXTINF:-1 group-title="Meus Canais",ESPN4
+https://iptv-org.github.io/channels/br/ESPN4#SD
+#EXTINF:-1 group-title="Meus Canais",ESPNExtra
+https://iptv-org.github.io/channels/br/ESPNExtra#SD
+#EXTINF:-1 group-title="Meus Canais",ge Rápido
+https://iptv-org.github.io/channels/br/geFast#SD
+#EXTINF:-1 group-title="Meus Canais",MegaPix
+https://iptv-org.github.io/channels/br/Megapix#SD
+#EXTINF:-1 group-title="Meus Canais",National Geographic
+https://iptv-org.github.io/channels/br/NationalGeographicWild#SD
+#EXTINF:-1 group-title="Meus Canais",Nickelodeon
+https://iptv-org.github.io/channels/br/Nickelodeon#HD
+#EXTINF:-1 group-title="Meus Canais",Oi Filmes
+https://iptv-org.github.io/channels/br/OiFilmes#SD
+
+#EXTINF:-1 group-title="futebol",Premiere Estreia10
+https://iptv-org.github.io/channels/br/Premiere10#SD
+#EXTINF:-1 group-title="futebol",PremiereClubes
+https://iptv-org.github.io/channels/br/PremiereClubes#SD
+#EXTINF:-1 group-title="futebol",Premiere1
+https://iptv-org.github.io/channels/br/PremiereFC1#SD
+#EXTINF:-1 group-title="futebol",Premiere2
+https://iptv-org.github.io/channels/br/PremiereFC2#SD
+#EXTINF:-1 group-title="futebol",Premiere3
+https://iptv-org.github.io/channels/br/PremiereFC3#SD
+#EXTINF:-1 group-title="futebol",Premiere4
+https://iptv-org.github.io/channels/br/PremiereFC4#SD
+#EXTINF:-1 group-title="futebol",Premiere5
+https://iptv-org.github.io/channels/br/PremiereFC5#SD
+#EXTINF:-1 group-title="futebol",Premiere6
+https://iptv-org.github.io/channels/br/PremiereFC6#SD
+#EXTINF:-1 group-title="futebol",Premiere7
+https://iptv-org.github.io/channels/br/PremiereFC7#SD
+#EXTINF:-1 group-title="futebol",Premiere8
+https://iptv-org.github.io/channels/br/PremiereFC8#SD
+#EXTINF:-1 group-title="futebol",Premiere9
+https://iptv-org.github.io/channels/br/PremiereFC9#SD
+#EXTINF:-1 group-title="futebol",PremiereFc24H
+https://iptv-org.github.io/channels/br/PremiereFC24h#SD
+#EXTINF:-1 group-title="futebol",SporTV
+https://iptv-org.github.io/channels/br/SporTV#SD
+
+
+
